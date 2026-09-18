@@ -35,8 +35,9 @@
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Roboto:wght@400;700;900&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="dist/styles.css" />
+<link rel="stylesheet" href="dist/theme-light.css?v=type4" />
 
 <script type="application/ld+json">
 {
@@ -100,6 +101,7 @@
           <li><a href="handpan-classes.html" class="block px-4 py-2 normal-case tracking-normal text-ink hover:text-crimson">Handpan Classes</a></li>
         </ul>
       </li>
+      <li><a href="sound-healing-retreat.html" class="hover:text-crimson">Retreat</a></li>
       <li><a href="portfolio.html" class="hover:text-crimson">Gallery</a></li>
       <li><a href="contact.html" class="text-crimson">Contact</a></li>
     </ul>
@@ -112,6 +114,7 @@
     <li><a href="index.html#formats-heading" class="block py-2 pl-4 normal-case text-ink-soft">&mdash; Bansuri Classes</a></li>
     <li><a href="western-music-classes.html" class="block py-2 pl-4 normal-case text-ink-soft">&mdash; Guitar Classes</a></li>
     <li><a href="handpan-classes.html" class="block py-2 pl-4 normal-case text-ink-soft">&mdash; Handpan Classes</a></li>
+    <li><a href="sound-healing-retreat.html" class="block py-2">Retreat</a></li>
     <li><a href="portfolio.html" class="block py-2">Gallery</a></li>
     <li><a href="contact.html" class="block py-2">Contact</a></li>
   </ul>
@@ -149,6 +152,10 @@
             <div><dt class="sr-only">Email</dt><dd><a href="mailto:hello@anhadflute.com" class="hover:text-crimson">hello@anhadflute.com</a></dd></div>
           </div>
           <div class="flex items-center gap-3">
+            <svg class="h-5 w-5 shrink-0 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <div><dt class="sr-only">Phone</dt><dd><a href="tel:+919711964456" class="hover:text-crimson">+91 97119 64456</a></dd></div>
+          </div>
+          <div class="flex items-center gap-3">
             <svg class="h-5 w-5 shrink-0 text-crimson" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
             <div><dt class="sr-only">Instagram</dt><dd><a href="https://www.instagram.com/anhad.flute" target="_blank" rel="noopener" class="hover:text-crimson">@anhad.flute</a></dd></div>
           </div>
@@ -183,22 +190,23 @@
 
   <section class="px-6 py-14 sm:py-16" aria-labelledby="form-heading">
     <div class="mx-auto max-w-xl">
-      <p class="kicker mb-2">Prefer Email?</p>
+      <p class="kicker mb-2">Prefer to Write?</p>
       <h2 id="form-heading" class="font-serif text-2xl font-bold text-ink">Send a Message</h2>
-      <form action="mailto:hello@anhadflute.com" method="post" enctype="text/plain" class="mt-6 space-y-4">
+      <p class="mt-2 text-sm text-ink-soft">This opens WhatsApp with your note — Kamal replies there.</p>
+      <form id="contact-form" class="mt-6 space-y-4">
         <div>
           <label for="name" class="kicker mb-1 block">Name</label>
           <input id="name" name="name" type="text" required class="w-full rounded-xl border border-rule bg-paper px-4 py-3 text-ink placeholder:text-ink-faint focus:border-crimson focus:outline-none" placeholder="Your name" />
         </div>
         <div>
-          <label for="email" class="kicker mb-1 block">Email</label>
-          <input id="email" name="email" type="email" required class="w-full rounded-xl border border-rule bg-paper px-4 py-3 text-ink placeholder:text-ink-faint focus:border-crimson focus:outline-none" placeholder="you@example.com" />
+          <label for="city" class="kicker mb-1 block">City</label>
+          <input id="city" name="city" type="text" class="w-full rounded-xl border border-rule bg-paper px-4 py-3 text-ink placeholder:text-ink-faint focus:border-crimson focus:outline-none" placeholder="Rishikesh, or your city" />
         </div>
         <div>
           <label for="message" class="kicker mb-1 block">Message</label>
           <textarea id="message" name="message" rows="4" required class="w-full rounded-xl border border-rule bg-paper px-4 py-3 text-ink placeholder:text-ink-faint focus:border-crimson focus:outline-none" placeholder="Tell us what you'd like to learn..."></textarea>
         </div>
-        <button type="submit" class="btn-primary w-full sm:w-auto">Send Message</button>
+        <button type="submit" class="btn-primary w-full sm:w-auto">Send on WhatsApp</button>
       </form>
     </div>
   </section>
@@ -216,6 +224,7 @@
       <a href="flute-guide.html" class="hover:text-crimson">Flute Guide</a>
       <a href="buy-a-flute.html" class="hover:text-crimson">Buy a Flute</a>
       <a href="classes.html" class="hover:text-crimson">Classes</a>
+      <a href="sound-healing-retreat.html" class="hover:text-crimson">Retreat</a>
       <a href="portfolio.html" class="hover:text-crimson">Gallery</a>
       <a href="contact.html" class="hover:text-crimson">Contact</a>
       <a href="sitemap.html" class="hover:text-crimson">Sitemap</a>
@@ -230,7 +239,7 @@
 </footer>
 
 <!-- FLOATING ACTIONS -->
-<audio id="ambient-audio" src="dist/audio/flute-ambience.m4a" loop preload="none"></audio>
+<audio id="ambient-audio" src="dist/audio/anhad-studio.mp3" loop preload="none"></audio>
 <div id="fab-stack" class="fixed bottom-5 right-5 z-40 flex flex-col gap-3 transition-all duration-300 ease-out sm:bottom-8 sm:right-8">
   <button id="music-toggle" type="button" class="fab bg-[#1a1a1a]" aria-pressed="false" aria-label="Play studio flute ambience">
     <svg id="music-icon-note" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 18V5l12-2v13" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
@@ -246,6 +255,17 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
+  var contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var city = document.getElementById('city').value.trim();
+      var message = document.getElementById('message').value.trim();
+      var text = 'Hi Kamal, I am ' + name + (city ? ' from ' + city : '') + '. ' + message;
+      window.open('https://wa.me/919711964456?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    });
+  }
   const toggle = document.getElementById('nav-toggle');
   const mobileLinks = document.getElementById('nav-links-mobile');
   toggle.addEventListener('click', () => {

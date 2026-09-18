@@ -41,8 +41,9 @@
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Roboto:wght@400;700;900&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="dist/styles.css" />
+<link rel="stylesheet" href="dist/theme-light.css?v=type13" />
 
 <script type="application/ld+json">
 {
@@ -72,8 +73,10 @@
         { "@type": "Place", "name": "Tapovan" },
         { "@type": "Place", "name": "Laxman Jhula" }
       ],
+      "telephone": "+919711964456",
+      "email": "hello@anhadflute.com",
       "founder": { "@id": "https://anhadflute.in/#kamal-negi" },
-      "sameAs": ["https://share.google/xFFr9ZrnpyYhviqTd", "https://www.instagram.com/anhad.flute"]
+      "sameAs": ["https://share.google/xFFr9ZrnpyYhviqTd", "https://www.instagram.com/anhad.flute", "https://youtube.com/@anhadflute"]
     },
     {
       "@type": "Person",
@@ -220,8 +223,10 @@
           <li><a href="index.html#formats-heading" class="block px-4 py-2 normal-case tracking-normal text-ink hover:text-crimson">Bansuri Classes</a></li>
           <li><a href="western-music-classes.html" class="block px-4 py-2 normal-case tracking-normal text-ink hover:text-crimson">Guitar Classes</a></li>
           <li><a href="handpan-classes.html" class="block px-4 py-2 normal-case tracking-normal text-ink hover:text-crimson">Handpan Classes</a></li>
+          <li><a href="sound-healing-retreat.html" class="block px-4 py-2 normal-case tracking-normal text-ink hover:text-crimson">Sound Healing Retreat</a></li>
         </ul>
       </li>
+      <li><a href="sound-healing-retreat.html" class="hover:text-crimson">Retreat</a></li>
       <li><a href="portfolio.html" class="hover:text-crimson">Gallery</a></li>
       <li><a href="contact.html" class="hover:text-crimson">Contact</a></li>
     </ul>
@@ -234,6 +239,7 @@
     <li><a href="index.html#formats-heading" class="block py-2 pl-4 normal-case text-ink-soft">&mdash; Bansuri Classes</a></li>
     <li><a href="western-music-classes.html" class="block py-2 pl-4 normal-case text-ink-soft">&mdash; Guitar Classes</a></li>
     <li><a href="handpan-classes.html" class="block py-2 pl-4 normal-case text-ink-soft">&mdash; Handpan Classes</a></li>
+    <li><a href="sound-healing-retreat.html" class="block py-2">Retreat</a></li>
     <li><a href="portfolio.html" class="block py-2">Gallery</a></li>
     <li><a href="contact.html" class="block py-2">Contact</a></li>
   </ul>
@@ -242,118 +248,180 @@
 <main>
 
   <!-- HERO -->
-  <section class="relative overflow-hidden px-6 py-24 sm:py-40 mb-3 sm:mb-4 bg-paper">
-    <svg class="pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true">
-      <defs>
-        <pattern id="sur-wall" width="252" height="96" patternUnits="userSpaceOnUse">
-          <!-- row 1 -->
-          <rect x="4" y="6" width="116" height="36" rx="3" fill="none" stroke="#F5F1E8" stroke-width="1" transform="rotate(-0.6 62 24)" />
-          <rect x="130" y="5" width="116" height="37" rx="3" fill="none" stroke="#F5F1E8" stroke-width="1" transform="rotate(0.5 188 24)" />
-          <!-- row 2, offset half a brick -->
-          <rect x="-58" y="53" width="116" height="36" rx="3" fill="none" stroke="#F5F1E8" stroke-width="1" transform="rotate(0.4 0 71)" />
-          <rect x="68" y="54" width="116" height="35" rx="3" fill="none" stroke="#F5F1E8" stroke-width="1" transform="rotate(-0.5 126 71)" />
-          <rect x="194" y="53" width="116" height="36" rx="3" fill="none" stroke="#F5F1E8" stroke-width="1" transform="rotate(0.6 252 71)" />
-          <!-- etched sur on occasional bricks -->
-          <text x="62" y="31" text-anchor="middle" font-family="'Noto Serif Devanagari', serif" font-size="17" font-weight="700" fill="#C41230" opacity="0.9" transform="rotate(-0.6 62 24)">सा</text>
-          <text x="126" y="78" text-anchor="middle" font-family="'Noto Serif Devanagari', serif" font-size="16" font-weight="700" fill="#D9A441" opacity="0.85" transform="rotate(-0.5 126 71)">रे</text>
-          <text x="188" y="30" text-anchor="middle" font-family="'Noto Serif Devanagari', serif" font-size="16" font-weight="700" fill="#F5F1E8" opacity="0.8" transform="rotate(0.5 188 24)">ग</text>
-        </pattern>
-        <radialGradient id="wall-fade" cx="50%" cy="45%" r="72%">
-          <stop offset="0%" stop-color="#000" stop-opacity="0" />
-          <stop offset="55%" stop-color="#000" stop-opacity="0.35" />
-          <stop offset="100%" stop-color="#000" stop-opacity="0.9" />
-        </radialGradient>
-      </defs>
-      <rect width="100%" height="100%" fill="url(#sur-wall)" opacity="0.07" />
-      <rect width="100%" height="100%" fill="url(#wall-fade)" />
-    </svg>
-    <div id="wall-light" class="pointer-events-none absolute left-0 top-0 h-[480px] w-[480px] rounded-full" style="background: radial-gradient(circle, rgba(196,18,48,0.09) 0%, rgba(196,18,48,0.045) 45%, transparent 70%);" aria-hidden="true"></div>
-    <svg class="pointer-events-none absolute -bottom-4 right-8 h-40 w-24 text-gold opacity-[0.14] rotate-12" aria-hidden="true"><use href="#peacock-feather" /></svg>
-    <svg class="pointer-events-none absolute -right-16 -top-16 h-72 w-72 opacity-[0.07]" viewBox="0 0 100 100" aria-hidden="true">
-      <ellipse cx="50" cy="50" rx="46" ry="34" fill="#C41230" filter="url(#wash)" />
-    </svg>
-    <svg class="pointer-events-none absolute inset-x-0 bottom-0 h-40 w-full opacity-[0.14] sm:h-48" preserveAspectRatio="none" viewBox="0 0 1200 220" aria-hidden="true">
-      <path d="M0,120 L110,55 L190,100 L280,40 L370,95 L460,60 L560,105 L650,50 L740,100 L840,65 L940,108 L1040,58 L1200,95 L1200,220 L0,220 Z" fill="#F5F1E8" />
-      <path class="river-shimmer" d="M0,175 C130,160 260,190 390,170 C520,150 650,185 780,165 C880,150 1000,168 1200,158" fill="none" stroke="#C41230" stroke-width="1.4" />
-      <path class="river-shimmer" d="M0,195 C130,183 260,205 390,190 C520,175 650,202 780,188 C880,178 1000,192 1200,184" fill="none" stroke="#C41230" stroke-width="1" />
-    </svg>
-    <div class="relative mx-auto max-w-3xl text-center">
-      <div class="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full sm:h-80 sm:w-80" style="background: radial-gradient(circle, rgba(196,18,48,0.10) 0%, rgba(196,18,48,0.04) 45%, transparent 72%);" aria-hidden="true"></div>
-      <p class="hero-anim kicker mb-4">Anhad Flute · Rishikesh, Uttarakhand</p>
-      <h1 class="hero-anim text-sweep font-serif text-4xl font-bold leading-tight text-ink sm:text-5xl">
-        Bansuri Flute Classes in Rishikesh, near Tapovan &amp; Laxman Jhula
-      </h1>
-      <p class="hero-anim mx-auto mt-5 max-w-xl text-ink-soft">
-        Learn the Indian bamboo flute with Kamal Negi at Artshala, Rishikesh Pottery Studio.
-        Correct blowing technique, easy fingering, breath control and raag basics —
-        taught with a filmmaker's ear for rhythm and feeling.
-      </p>
-      <div class="hero-anim mt-8 flex flex-wrap justify-center gap-4">
-        <a href="contact.html" class="btn-primary">Ask Us Anything on WhatsApp</a>
-        <a href="flute-guide.html" class="btn-outline">Read the Flute Guide</a>
+  <section class="siv-hero mb-0">
+    <img class="siv-hero-photo" src="dist/gallery/full/gallery-17.webp" alt="Kamal Negi teaching bansuri at Artshala, Rishikesh, with the hills behind the studio" width="1600" height="1067" />
+    <div class="siv-hero-veil" aria-hidden="true"></div>
+    <div class="relative mx-auto flex min-h-[88vh] max-w-6xl flex-col px-6 pb-28 pt-8 sm:pb-32 sm:pt-10">
+      <blockquote class="hero-anim siv-quote max-w-2xl">
+        <span class="siv-mark" aria-hidden="true">&ldquo;</span>
+        <p>The flute doesn't just teach you music. It teaches you to breathe again.</p>
+        <cite>~ Kamal Negi</cite>
+      </blockquote>
+      <div class="siv-hero-foot mt-auto pt-16 sm:pt-24">
+        <h1 class="hero-anim siv-welcome">Welcome to<br />Anhad Flute</h1>
+        <p class="hero-anim siv-strive">We strive to
+          <span class="siv-rotate" aria-hidden="true">
+            <span>breathe</span>
+            <span>listen</span>
+            <span>play</span>
+          </span>
+          <span class="sr-only">breathe, listen, and play</span>
+        </p>
+        <p class="hero-anim mt-4 max-w-xl text-sm sm:text-base" style="color:rgba(245,243,239,0.88);">
+          Bansuri classes with Kamal Negi at Artshala, near Tapovan &amp; Laxman Jhula — guitar and handpan in the same quiet studio.
+        </p>
+        <div class="hero-anim mt-8 flex flex-wrap gap-4">
+          <a href="https://wa.me/919711964456?text=Hi%20Kamal%2C%20I'd%20like%20to%20know%20more%20about%20flute%20classes." target="_blank" rel="noopener" class="btn-primary">Message on WhatsApp</a>
+          <a href="classes.html" class="btn-hero-outline">See All Classes</a>
+          <a href="sound-healing-retreat.html" class="btn-hero-outline">5-Day Retreat</a>
+        </div>
       </div>
     </div>
-    <div class="contents-strip relative mx-auto mt-14 max-w-6xl">
-      <span>Technique</span><span>Breath</span><span>Fingering</span><span>Raag</span><span>Improvisation</span>
+    <a href="sound-healing-retreat.html" class="siv-retreat-peek">
+      <span class="siv-retreat-peek-kicker">New · 5-Day Course</span>
+      <span class="siv-retreat-peek-title">Sound Healing Yoga Retreat</span>
+      <span class="siv-retreat-peek-go">See the 5 days</span>
+    </a>
+  </section>
+
+  <!-- SOUND HEALING YOGA RETREAT -->
+  <section class="siv-retreat relative overflow-hidden px-6 py-20 sm:py-28 mb-3 sm:mb-4" aria-labelledby="retreat-heading">
+    <div class="relative mx-auto max-w-6xl">
+      <p class="kicker mb-2">New · 5-Day Course</p>
+      <h2 id="retreat-heading" class="font-serif text-3xl font-bold text-ink sm:text-5xl">Sound Healing Yoga Retreat</h2>
+      <p class="mt-4 max-w-2xl text-ink-soft">Five days in Tapovan — yoga, sound healing, and bansuri with Kamal Negi, hosted with <a href="https://www.lilysretreats.com/" target="_blank" rel="noopener" class="text-crimson underline underline-offset-2">Lily's Retreats &amp; Stays</a>. Dates, fees and what is included — ask on WhatsApp.</p>
+      <ol class="siv-retreat-days">
+        <li>
+          <span class="siv-retreat-n">01</span>
+          <h3>Arrive &amp; breathe</h3>
+          <p>Settle at the studio. Slow the breath. Let the river set the pace before any technique begins.</p>
+        </li>
+        <li>
+          <span class="siv-retreat-n">02</span>
+          <h3>Sound healing</h3>
+          <p>Rest in tone and vibration — a first map of how sound moves through the body, not just the ear.</p>
+        </li>
+        <li>
+          <span class="siv-retreat-n">03</span>
+          <h3>Yoga &amp; stillness</h3>
+          <p>Unhurried asana and rest that support listening — so the next day's sound work sits on a quiet body.</p>
+        </li>
+        <li>
+          <span class="siv-retreat-n">04</span>
+          <h3>Flute &amp; voice</h3>
+          <p>The bansuri as a healing instrument: long tones, simple phrases, and the courage to play without performing.</p>
+        </li>
+        <li>
+          <span class="siv-retreat-n">05</span>
+          <h3>Carry it home</h3>
+          <p>Close the five days with a practice you can keep — breath, a few notes, and the same unhurried attention.</p>
+        </li>
+      </ol>
+      <a href="sound-healing-retreat.html" class="btn-primary mt-10">Open the Retreat Page</a>
     </div>
-    <svg class="pointer-events-none relative mx-auto mt-8 block h-8 w-full max-w-6xl px-6" viewBox="0 0 1160 32" preserveAspectRatio="none" aria-hidden="true">
-      <path id="hero-wave" d="M0,16 C60,2 120,30 180,16 C240,2 300,30 360,16 C420,2 480,30 540,16 C600,2 660,30 720,16 C780,2 840,30 900,16 C960,2 1020,30 1080,16 C1110,9 1140,23 1160,16" fill="none" stroke="#C41230" stroke-width="1.2" stroke-linecap="round" />
-    </svg>
   </section>
 
   <!-- WHAT YOU'LL LEARN -->
-  <section class="relative overflow-hidden px-6 py-24 sm:py-32 mb-3 sm:mb-4 bg-paper" aria-labelledby="learn-heading">
-    <span class="pointer-events-none absolute -right-8 -top-10 select-none devanagari font-serif text-9xl font-extrabold text-ink/5" style="transform: rotate(-5deg);" aria-hidden="true">ग</span>
-    <span class="pointer-events-none absolute left-[2%] bottom-[-8%] select-none devanagari font-serif text-8xl font-extrabold text-crimson/5" style="transform: rotate(8deg);" aria-hidden="true">प</span>
-    <div class="relative mx-auto max-w-6xl">
+  <section class="siv-learn relative overflow-hidden px-6 py-24 sm:py-32 mb-3 sm:mb-4" aria-labelledby="learn-heading">
+    <img class="siv-learn-bg" src="dist/bg/rishikesh-hills.jpg" alt="" width="2200" height="1650" decoding="async" aria-hidden="true" />
+    <div class="siv-learn-veil" aria-hidden="true"></div>
+    <div class="relative mx-auto max-w-6xl text-center">
       <p class="kicker mb-2">Curriculum</p>
-      <h2 id="learn-heading" class="font-serif text-3xl font-bold text-ink sm:text-4xl">What You'll Learn</h2>
-      <div class="mt-10 grid gap-px overflow-hidden rounded-2xl border border-rule bg-rule sm:grid-cols-2 lg:grid-cols-4">
-        <div class="bg-paper p-6">
-          <svg class="mb-4 h-8 w-8" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 20c8-10 24-10 32 0" fill="none" stroke="#C41230" stroke-width="1.6"/></svg>
-          <h3 class="font-serif text-lg font-bold">Blowing Technique</h3>
-          <p class="mt-2 text-sm text-ink-soft">Correct embouchure and airflow — the foundation of a clean, resonant tone.</p>
+      <h2 id="learn-heading" class="font-serif text-3xl font-bold text-ink sm:text-5xl">What You'll Learn</h2>
+      <p class="mx-auto mt-4 max-w-xl text-ink-soft">Four pillars, one circle. Tap an icon — or watch it turn — to see how a first lesson is built.</p>
+
+      <div id="anhad-circles" class="anhad-circles" role="tablist" aria-label="What you will learn">
+        <div class="anhad-circles-ring" aria-hidden="true"></div>
+        <div class="anhad-circles-core">
+          <div class="anhad-circles-pane" data-circle-pane="1" role="tabpanel">
+            <div class="anhad-circles-title">Blowing</div>
+            <div class="anhad-circles-text">Correct embouchure and airflow — the foundation of a clean, resonant tone.</div>
+          </div>
+          <div class="anhad-circles-pane" data-circle-pane="2" role="tabpanel" hidden>
+            <div class="anhad-circles-title">Fingering</div>
+            <div class="anhad-circles-text">Easy, structured fingering drills that build muscle memory fast.</div>
+          </div>
+          <div class="anhad-circles-pane" data-circle-pane="3" role="tabpanel" hidden>
+            <div class="anhad-circles-title">Breath</div>
+            <div class="anhad-circles-text">Exercises for sustained, steady breath — the source of a mature sound.</div>
+          </div>
+          <div class="anhad-circles-pane" data-circle-pane="4" role="tabpanel" hidden>
+            <div class="anhad-circles-title">Raag</div>
+            <div class="anhad-circles-text">Raag basics that open the door to real, expressive improvisation.</div>
+          </div>
         </div>
-        <div class="bg-paper p-6">
-          <svg class="mb-4 h-8 w-8" viewBox="0 0 40 40" aria-hidden="true"><circle cx="8" cy="20" r="2.4" fill="#C41230"/><circle cx="17" cy="20" r="2.4" fill="#C41230"/><circle cx="26" cy="20" r="2.4" fill="#C41230"/><circle cx="35" cy="20" r="2.4" fill="#C41230"/></svg>
-          <h3 class="font-serif text-lg font-bold">Fingering Methods</h3>
-          <p class="mt-2 text-sm text-ink-soft">Easy, structured fingering drills that build muscle memory fast.</p>
-        </div>
-        <div class="bg-paper p-6">
-          <svg class="mb-4 h-8 w-8" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 20a16 8 0 0032 0a16 8 0 00-32 0Z" fill="none" stroke="#C41230" stroke-width="1.6"/></svg>
-          <h3 class="font-serif text-lg font-bold">Breath Control</h3>
-          <p class="mt-2 text-sm text-ink-soft">Exercises for sustained, steady breath — the source of a mature sound.</p>
-        </div>
-        <div class="bg-paper p-6">
-          <svg class="mb-4 h-8 w-8" viewBox="0 0 40 40" aria-hidden="true"><path d="M4,28 C12,10 16,34 20,18 C24,4 28,30 36,12" fill="none" stroke="#C41230" stroke-width="1.6"/></svg>
-          <h3 class="font-serif text-lg font-bold">Raag &amp; Improvisation</h3>
-          <p class="mt-2 text-sm text-ink-soft">Raag basics that open the door to real, expressive improvisation.</p>
-        </div>
+        <button type="button" class="anhad-circles-tab is-active" data-circle-tab data-pos="1" role="tab" aria-selected="true" aria-label="Blowing technique">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 14c3-7 13-7 16 0" stroke-linecap="round"/><path d="M6 18c2.5-4 9.5-4 12 0" stroke-linecap="round"/></svg>
+        </button>
+        <button type="button" class="anhad-circles-tab" data-circle-tab data-pos="2" role="tab" aria-selected="false" aria-label="Fingering methods">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="6" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="18" cy="12" r="1.8"/></svg>
+        </button>
+        <button type="button" class="anhad-circles-tab" data-circle-tab data-pos="3" role="tab" aria-selected="false" aria-label="Breath control">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><ellipse cx="12" cy="12" rx="8" ry="4"/><path d="M12 8v8" stroke-linecap="round"/></svg>
+        </button>
+        <button type="button" class="anhad-circles-tab" data-circle-tab data-pos="4" role="tab" aria-selected="false" aria-label="Raag and improvisation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 16c2.5-8 4-2 6-8c2 8 3.5 2 8-6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTRUMENTS -->
+  <section class="relative overflow-hidden px-6 py-20 sm:py-28 mb-0 bg-paper" aria-labelledby="instruments-heading">
+    <div class="relative mx-auto max-w-6xl">
+      <p class="kicker mb-2">At the Studio</p>
+      <h2 id="instruments-heading" class="font-serif text-3xl font-bold text-ink sm:text-5xl">Find your way through sound</h2>
+      <p class="mt-4 max-w-2xl text-ink-soft">Three instruments, one unhurried room. Start with bansuri — or pick guitar or handpan if that is what you came to Rishikesh to learn.</p>
+      <div class="mt-10 grid gap-4 sm:grid-cols-3">
+        <a href="index.html#formats-heading" class="siv-card siv-card-bansuri">
+          <img src="dist/guide/for-flute.jpg" alt="Kamal Negi teaching bansuri on the Artshala terrace in Rishikesh" width="1600" height="1600" />
+          <div class="siv-card-veil" aria-hidden="true"></div>
+          <div class="siv-card-copy">
+            <h3>Bansuri</h3>
+            <p>Breath | Raag | Stillness</p>
+          </div>
+        </a>
+        <a href="western-music-classes.html" class="siv-card">
+          <img src="dist/teachers/pratik-sati.jpg" alt="Pratik Sati, guitar teacher at Anhad Flute" width="640" height="1138" />
+          <div class="siv-card-veil" aria-hidden="true"></div>
+          <div class="siv-card-copy">
+            <h3>Guitar</h3>
+            <p>Chord | Feel | Song</p>
+          </div>
+        </a>
+        <a href="handpan-classes.html" class="siv-card">
+          <img src="dist/video/handpan-1-poster.jpg" alt="Handpan classes at Anhad Flute, Rishikesh" width="464" height="832" />
+          <div class="siv-card-veil" aria-hidden="true"></div>
+          <div class="siv-card-copy">
+            <h3>Handpan</h3>
+            <p>Listen | Tone | Play</p>
+          </div>
+        </a>
       </div>
     </div>
   </section>
 
   <!-- CLASS FORMATS -->
   <section class="relative overflow-hidden px-6 py-24 text-ink sm:py-32 mb-3 sm:mb-4" aria-labelledby="formats-heading">
-    <div class="absolute inset-0 bg-[#0a1622]">
+    <div class="absolute inset-0 bg-[#e8d5b8]">
       <svg class="absolute inset-0 h-full w-full" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1200 500" aria-hidden="true">
         <defs>
           <linearGradient id="moon-sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#050c14" />
-            <stop offset="100%" stop-color="#132638" />
+            <stop offset="0%" stop-color="#f0dcc4" />
+            <stop offset="100%" stop-color="#dcc4a0" />
           </linearGradient>
           <radialGradient id="moon-glow" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#dfe9f5" stop-opacity="0.55" />
-            <stop offset="45%" stop-color="#dfe9f5" stop-opacity="0.12" />
-            <stop offset="100%" stop-color="#dfe9f5" stop-opacity="0" />
+            <stop offset="0%" stop-color="#fff6e0" stop-opacity="0.7" />
+            <stop offset="45%" stop-color="#f4d9a0" stop-opacity="0.2" />
+            <stop offset="100%" stop-color="#f4d9a0" stop-opacity="0" />
           </radialGradient>
         </defs>
         <rect x="0" y="0" width="1200" height="500" fill="url(#moon-sky)" />
         <circle class="moon-drift" cx="960" cy="110" r="70" fill="url(#moon-glow)" />
-        <circle class="moon-drift" cx="960" cy="110" r="30" fill="#eef4fb" />
-        <path d="M0,340 C120,300 200,360 320,320 C440,280 520,350 640,310 C760,270 860,340 1000,300 L1200,320 L1200,500 L0,500 Z" fill="#0d1c2c" />
-        <path class="river-shimmer" d="M0,420 C150,405 300,435 450,415 C600,395 750,430 900,410 C1000,398 1100,412 1200,405" fill="none" stroke="#6f8bab" stroke-width="1.2" stroke-opacity="0.3" />
-        <path class="river-shimmer" d="M0,450 C150,438 300,462 450,445 C600,428 750,455 900,440 C1000,431 1100,442 1200,436" fill="none" stroke="#6f8bab" stroke-width="1" stroke-opacity="0.2" />
+        <circle class="moon-drift" cx="960" cy="110" r="30" fill="#fff8ea" />
+        <path d="M0,340 C120,300 200,360 320,320 C440,280 520,350 640,310 C760,270 860,340 1000,300 L1200,320 L1200,500 L0,500 Z" fill="#c9b08a" />
+        <path class="river-shimmer" d="M0,420 C150,405 300,435 450,415 C600,395 750,430 900,410 C1000,398 1100,412 1200,405" fill="none" stroke="#8a6b4a" stroke-width="1.2" stroke-opacity="0.35" />
+        <path class="river-shimmer" d="M0,450 C150,438 300,462 450,445 C600,428 750,455 900,440 C1000,431 1100,442 1200,436" fill="none" stroke="#8a6b4a" stroke-width="1" stroke-opacity="0.22" />
       </svg>
     </div>
     <div class="relative mx-auto max-w-6xl">
@@ -373,7 +441,7 @@
           <p class="mt-2 text-sm text-ink/70">Live video-call lessons for students learning from outside Rishikesh.</p>
         </div>
       </div>
-      <a href="contact.html" class="btn-primary mt-10">Ask About Class Formats</a>
+      <a href="https://wa.me/919711964456?text=Hi%20Kamal%2C%20I'd%20like%20to%20know%20more%20about%20class%20formats%20and%20fees." target="_blank" rel="noopener" class="btn-primary mt-10">Ask About Formats &amp; Fees</a>
     </div>
   </section>
 
@@ -409,7 +477,7 @@
 
   <!-- WHY BEGINNERS STRUGGLE -->
   <section class="relative overflow-hidden px-6 py-24 text-ink sm:py-32 mb-3 sm:mb-4" aria-labelledby="struggle-heading">
-    <div class="absolute inset-0 bg-gradient-to-b from-[#05070c] via-[#0a0e18] to-[#05070c]">
+    <div class="absolute inset-0 bg-gradient-to-b from-[#efe3cd] via-[#e8d5b0] to-[#efe3cd]">
       <svg id="stars-bg" class="absolute inset-0 h-full w-full" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1200 500" aria-hidden="true"></svg>
     </div>
     <div class="relative mx-auto max-w-6xl">
@@ -417,22 +485,22 @@
       <h2 id="struggle-heading" class="font-serif text-3xl font-bold sm:text-4xl">Why Most Beginners Get Stuck — and How to Get Past It</h2>
       <p class="mt-4 max-w-2xl text-ink/70">Almost every self-taught flute player hits the same four walls. None of them mean you lack talent — they mean nobody's corrected the small thing yet.</p>
       <div class="mt-10 grid gap-px overflow-hidden rounded-2xl border border-ink/15 bg-paper/15 sm:grid-cols-2 lg:grid-cols-4">
-        <div class="bg-[#0a0e18]/70 p-6 backdrop-blur-sm">
+        <div class="bg-paper/95 p-6 backdrop-blur-sm">
           <p class="kicker mb-3 text-crimson">The Problem</p>
           <h3 class="font-serif text-lg font-bold">"I can't get any sound out of it"</h3>
           <p class="mt-2 text-sm text-ink/70">Almost never a lung problem — it's embouchure. A few minutes of correction fixes what weeks of guessing alone can't.</p>
         </div>
-        <div class="bg-[#0a0e18]/70 p-6 backdrop-blur-sm">
+        <div class="bg-paper/95 p-6 backdrop-blur-sm">
           <p class="kicker mb-3 text-crimson">The Problem</p>
           <h3 class="font-serif text-lg font-bold">"I run out of breath after four notes"</h3>
           <p class="mt-2 text-sm text-ink/70">Untrained breath support runs out fast. Structured breathing drills fix this before it hardens into a habit.</p>
         </div>
-        <div class="bg-[#0a0e18]/70 p-6 backdrop-blur-sm">
+        <div class="bg-paper/95 p-6 backdrop-blur-sm">
           <p class="kicker mb-3 text-crimson">The Problem</p>
           <h3 class="font-serif text-lg font-bold">"My notes sound flat, sharp, or 'off'"</h3>
           <p class="mt-2 text-sm text-ink/70">Usually a finger-seal or angle issue, not a bad ear. A trained eye catches it instantly — a mirror never will.</p>
         </div>
-        <div class="bg-[#0a0e18]/70 p-6 backdrop-blur-sm">
+        <div class="bg-paper/95 p-6 backdrop-blur-sm">
           <p class="kicker mb-3 text-crimson">The Problem</p>
           <h3 class="font-serif text-lg font-bold">"I've plateaued learning alone"</h3>
           <p class="mt-2 text-sm text-ink/70">Videos get you the basics. They rarely get you past them — raag and improvisation are traditionally taught ear-to-ear, not screen-to-ear.</p>
@@ -497,7 +565,7 @@
 
   <!-- GALLERY -->
   <section class="relative overflow-hidden px-6 py-24 text-ink sm:py-32 mb-3 sm:mb-4" aria-labelledby="gallery-heading">
-    <div class="absolute inset-0 bg-gradient-to-br from-[#5a2a0f] via-[#3d1a0c] to-[#2a0f08]">
+    <div class="absolute inset-0 bg-gradient-to-br from-[#e8c9a0] via-[#d4b07a] to-[#c9a06a]">
       <div class="shine-sweep absolute inset-0"></div>
     </div>
     <div class="relative mx-auto max-w-6xl">
@@ -523,8 +591,10 @@
     <span class="pointer-events-none absolute -left-4 -top-6 select-none devanagari font-serif text-8xl font-extrabold text-ink/5" style="transform: rotate(-7deg);" aria-hidden="true">प</span>
     <div class="relative mx-auto max-w-6xl">
       <p class="kicker mb-2">Profile / 01</p>
+      <div class="mt-4 grid items-start gap-10 sm:grid-cols-[1.1fr_0.9fr]">
+        <div>
       <h2 id="about-heading" class="font-serif text-5xl font-extrabold leading-[0.85] text-ink sm:text-7xl">Kamal<br />Negi</h2>
-      <div class="mt-10 grid gap-10 sm:grid-cols-[1fr_auto] sm:items-start">
+      <div class="mt-10">
         <blockquote class="max-w-md border-l-2 border-crimson pl-5 font-serif text-lg italic text-ink-soft">
           "I teach flute the way I once cut film — for rhythm, for breath, for the feeling underneath the notes."
         </blockquote>
@@ -543,6 +613,11 @@
           the same — to play the flute with confidence, purity of sound, and genuine musical
           expression.
         </p>
+      </div>
+        </div>
+        <div class="overflow-hidden rounded-2xl border border-rule">
+          <img src="dist/gallery/thumb/gallery-17.webp" alt="Kamal Negi teaching bansuri flute technique at Artshala, Rishikesh" width="640" height="640" loading="lazy" decoding="async" class="h-full w-full object-cover" />
+        </div>
       </div>
     </div>
   </section>
@@ -582,10 +657,10 @@
       <svg class="absolute inset-0 h-full w-full" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1200 600" aria-hidden="true">
         <defs>
           <linearGradient id="sunset-sky" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#241436" />
-            <stop offset="45%" stop-color="#5a2a4d" />
-            <stop offset="72%" stop-color="#c8523f" />
-            <stop offset="100%" stop-color="#f4a34f" />
+            <stop offset="0%" stop-color="#f7e4c8" />
+            <stop offset="45%" stop-color="#f0c48a" />
+            <stop offset="72%" stop-color="#e08a4a" />
+            <stop offset="100%" stop-color="#d9a441" />
           </linearGradient>
           <radialGradient id="sun-glow" cx="50%" cy="50%" r="50%">
             <stop offset="0%" stop-color="#ffd9a0" stop-opacity="0.95" />
@@ -598,8 +673,8 @@
           <circle cx="600" cy="0" r="130" fill="url(#sun-glow)" />
           <circle cx="600" cy="0" r="52" fill="#ffe3b0" />
         </g>
-        <path d="M0,430 L90,370 L180,410 L260,340 L360,400 L460,350 L560,405 L660,360 L760,415 L860,370 L960,420 L1060,375 L1200,410 L1200,600 L0,600 Z" fill="#2c1830" opacity="0.92" />
-        <path d="M0,470 L140,420 L280,460 L420,405 L560,455 L700,415 L840,465 L980,425 L1200,460 L1200,600 L0,600 Z" fill="#1a0f22" />
+        <path d="M0,430 L90,370 L180,410 L260,340 L360,400 L460,350 L560,405 L660,360 L760,415 L860,370 L960,420 L1060,375 L1200,410 L1200,600 L0,600 Z" fill="#c4895a" opacity="0.85" />
+        <path d="M0,470 L140,420 L280,460 L420,405 L560,455 L700,415 L840,465 L980,425 L1200,460 L1200,600 L0,600 Z" fill="#b07548" />
       </svg>
     </div>
     <div class="relative mx-auto max-w-3xl">
@@ -628,7 +703,7 @@
           trying to breathe well. The music follows.
         </p>
       </div>
-      <a href="contact.html" class="btn-primary mt-10">Begin Your First Breath</a>
+      <a href="https://wa.me/919711964456?text=Hi%20Kamal%2C%20I'd%20like%20to%20begin%20flute%20classes." target="_blank" rel="noopener" class="btn-primary mt-10">Begin Your First Breath</a>
     </div>
   </section>
 
@@ -701,6 +776,7 @@
       <a href="flute-guide.html" class="hover:text-crimson">Flute Guide</a>
       <a href="buy-a-flute.html" class="hover:text-crimson">Buy a Flute</a>
       <a href="classes.html" class="hover:text-crimson">Classes</a>
+      <a href="sound-healing-retreat.html" class="hover:text-crimson">Retreat</a>
       <a href="portfolio.html" class="hover:text-crimson">Gallery</a>
       <a href="contact.html" class="hover:text-crimson">Contact</a>
       <a href="sitemap.html" class="hover:text-crimson">Sitemap</a>
@@ -715,7 +791,7 @@
 </footer>
 
 <!-- FLOATING ACTIONS -->
-<audio id="ambient-audio" src="dist/audio/flute-ambience.m4a" loop preload="none"></audio>
+<audio id="ambient-audio" src="dist/audio/anhad-studio.mp3" loop preload="none"></audio>
 <div id="fab-stack" class="fixed bottom-5 right-5 z-40 flex flex-col gap-3 transition-all duration-300 ease-out sm:bottom-8 sm:right-8">
   <button id="music-toggle" type="button" class="fab bg-[#1a1a1a]" aria-pressed="false" aria-label="Play studio flute ambience">
     <svg id="music-icon-note" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 18V5l12-2v13" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
@@ -819,12 +895,12 @@
     var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     gsap.from('.hero-anim', {
-      opacity: 0,
-      y: 24,
-      duration: 0.9,
-      stagger: 0.18,
+      opacity: prefersReducedMotion ? 1 : 0.85,
+      y: prefersReducedMotion ? 0 : 12,
+      duration: 0.7,
+      stagger: 0.12,
       ease: 'power2.out',
-      delay: prefersReducedMotion ? 0 : 0.1
+      delay: 0
     });
 
     // Roving grayish light over the sur wall
@@ -844,6 +920,47 @@
       }
       wander();
     }
+  })();
+</script>
+<script>
+  (function () {
+    var root = document.getElementById('anhad-circles');
+    if (!root) return;
+    var tabs = root.querySelectorAll('[data-circle-tab]');
+    var panes = root.querySelectorAll('[data-circle-pane]');
+    var i = 0;
+    var timer = null;
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function show(n) {
+      i = n;
+      tabs.forEach(function (t, idx) {
+        var on = idx === n;
+        t.classList.toggle('is-active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      panes.forEach(function (p, idx) {
+        p.hidden = idx !== n;
+      });
+    }
+
+    function tick() { show((i + 1) % tabs.length); }
+    function start() {
+      if (reduced) return;
+      clearInterval(timer);
+      timer = setInterval(tick, 3500);
+    }
+    function stop() { clearInterval(timer); timer = null; }
+
+    tabs.forEach(function (t, idx) {
+      t.addEventListener('click', function () { show(idx); start(); });
+    });
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    root.addEventListener('focusin', stop);
+    root.addEventListener('focusout', start);
+    show(0);
+    start();
   })();
 </script>
 </body>

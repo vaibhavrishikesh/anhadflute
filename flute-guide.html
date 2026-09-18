@@ -34,8 +34,9 @@
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Roboto:wght@400;700;900&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="dist/styles.css" />
+<link rel="stylesheet" href="dist/theme-light.css?v=type6" />
 
 <script type="application/ld+json">
 {
@@ -122,6 +123,7 @@
           <li><a href="handpan-classes.html" class="block px-4 py-2 normal-case tracking-normal text-ink hover:text-crimson">Handpan Classes</a></li>
         </ul>
       </li>
+      <li><a href="sound-healing-retreat.html" class="hover:text-crimson">Retreat</a></li>
       <li><a href="portfolio.html" class="hover:text-crimson">Gallery</a></li>
       <li><a href="contact.html" class="hover:text-crimson">Contact</a></li>
     </ul>
@@ -134,6 +136,7 @@
     <li><a href="index.html#formats-heading" class="block py-2 pl-4 normal-case text-ink-soft">&mdash; Bansuri Classes</a></li>
     <li><a href="western-music-classes.html" class="block py-2 pl-4 normal-case text-ink-soft">&mdash; Guitar Classes</a></li>
     <li><a href="handpan-classes.html" class="block py-2 pl-4 normal-case text-ink-soft">&mdash; Handpan Classes</a></li>
+    <li><a href="sound-healing-retreat.html" class="block py-2">Retreat</a></li>
     <li><a href="portfolio.html" class="block py-2">Gallery</a></li>
     <li><a href="contact.html" class="block py-2">Contact</a></li>
   </ul>
@@ -252,51 +255,77 @@
     <section id="fingering" aria-labelledby="h-finger">
       <h2 id="h-finger" class="font-serif text-2xl font-bold text-ink sm:text-3xl">Easy Fingering Methods</h2>
       <p class="mt-4">
-        A standard six-hole bansuri is played with three fingers of each hand, leaving all holes
-        open for the lowest note and progressively closing them from the bottom hole upward to
-        raise the pitch step by step.
+        A standard six-hole bansuri is played with three fingers of each hand. All holes closed
+        is Sa — the home note. Lift fingers from the far end of the flute, one hole at a time,
+        to walk up Re, Ga, Ma, Pa, Dha, Ni. Komal (flat) notes use a half-covered hole.
       </p>
 
-      <div class="my-8 grid gap-6 sm:grid-cols-3">
-        <figure class="rounded-2xl border border-rule p-5 text-center">
-          <svg viewBox="0 0 40 120" class="mx-auto h-28" role="img" aria-label="All six holes open — lowest note">
-            <rect x="17" y="4" width="6" height="112" rx="3" fill="none" stroke="#F5F1E8" stroke-width="1.2"/>
-            <circle cx="20" cy="24" r="3" fill="none" stroke="#C41230" stroke-width="1.2"/>
-            <circle cx="20" cy="40" r="3" fill="none" stroke="#C41230" stroke-width="1.2"/>
-            <circle cx="20" cy="56" r="3" fill="none" stroke="#C41230" stroke-width="1.2"/>
-            <circle cx="20" cy="72" r="3" fill="none" stroke="#C41230" stroke-width="1.2"/>
-            <circle cx="20" cy="88" r="3" fill="none" stroke="#C41230" stroke-width="1.2"/>
-            <circle cx="20" cy="104" r="3" fill="none" stroke="#C41230" stroke-width="1.2"/>
-          </svg>
-          <figcaption class="kicker mt-3">All Open — Sa (Low)</figcaption>
-        </figure>
-        <figure class="rounded-2xl border border-rule p-5 text-center">
-          <svg viewBox="0 0 40 120" class="mx-auto h-28" role="img" aria-label="Bottom three holes closed — middle note">
-            <rect x="17" y="4" width="6" height="112" rx="3" fill="none" stroke="#F5F1E8" stroke-width="1.2"/>
-            <circle cx="20" cy="24" r="3" fill="none" stroke="#C41230" stroke-width="1.2"/>
-            <circle cx="20" cy="40" r="3" fill="none" stroke="#C41230" stroke-width="1.2"/>
-            <circle cx="20" cy="56" r="3" fill="none" stroke="#C41230" stroke-width="1.2"/>
-            <circle cx="20" cy="72" r="3" fill="#C41230"/>
-            <circle cx="20" cy="88" r="3" fill="#C41230"/>
-            <circle cx="20" cy="104" r="3" fill="#C41230"/>
-          </svg>
-          <figcaption class="kicker mt-3">Half Closed — Pa (Middle)</figcaption>
-        </figure>
-        <figure class="rounded-2xl border border-rule p-5 text-center">
-          <svg viewBox="0 0 40 120" class="mx-auto h-28" role="img" aria-label="All six holes closed — highest note">
-            <rect x="17" y="4" width="6" height="112" rx="3" fill="none" stroke="#F5F1E8" stroke-width="1.2"/>
-            <circle cx="20" cy="24" r="3" fill="#C41230"/>
-            <circle cx="20" cy="40" r="3" fill="#C41230"/>
-            <circle cx="20" cy="56" r="3" fill="#C41230"/>
-            <circle cx="20" cy="72" r="3" fill="#C41230"/>
-            <circle cx="20" cy="88" r="3" fill="#C41230"/>
-            <circle cx="20" cy="104" r="3" fill="#C41230"/>
-          </svg>
-          <figcaption class="kicker mt-3">All Closed — Sa (High)</figcaption>
-        </figure>
+      <div class="fc-board" id="fingering-chart">
+        <div class="fc-brand">
+          <span class="fc-brand-mark">Anhad Flute</span>
+          <span class="fc-brand-place">Rishikesh · Artshala</span>
+        </div>
+        <svg class="fc-flute-svg" id="fc-flute" viewBox="0 0 640 120" role="button" tabindex="0" aria-label="Press and hold the flute to hear this note" aria-labelledby="fc-flute-title">
+          <title id="fc-flute-title">Six-hole bansuri showing finger positions. Press and hold to hear the note.</title>
+          <defs>
+            <linearGradient id="fc-bamboo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#e8c9a0" />
+              <stop offset="45%" stop-color="#c4895a" />
+              <stop offset="100%" stop-color="#9a6238" />
+            </linearGradient>
+          </defs>
+          <rect x="24" y="38" width="592" height="44" rx="22" fill="url(#fc-bamboo)" />
+          <rect x="24" y="38" width="592" height="44" rx="22" fill="none" stroke="#5c3a22" stroke-width="1.2" />
+          <text x="118" y="66" font-family="Roboto, Lato, sans-serif" font-size="11" font-weight="700" letter-spacing="3" fill="#f5f3ef">ANHAD</text>
+          <circle cx="78" cy="60" r="9" fill="#2a1a10" stroke="#f5f3ef" stroke-width="1.2" />
+          <text x="68" y="96" font-size="8" fill="#7a9aa0">blow</text>
+          <g id="fc-holes"></g>
+        </svg>
+        <div class="fc-readout">
+          <span class="fc-dev" id="fc-dev">सा</span>
+          <span class="fc-sargam" id="fc-sargam">Sa</span>
+          <span class="fc-west" id="fc-west">Western: C &nbsp;·&nbsp; all holes closed</span>
+          <p class="fc-tip" id="fc-tip">The home note. Cover every hole with the pad of the finger — not the tip.</p>
+        </div>
+        <div class="fc-keys" id="fc-keys" role="group" aria-label="Sargam notes"></div>
+        <div class="fc-tools">
+          <div class="fc-legend">
+            <span><i class="fc-dot fc-dot-closed"></i>Closed</span>
+            <span><i class="fc-dot fc-dot-half"></i>Half</span>
+            <span><i class="fc-dot fc-dot-open"></i>Open</span>
+          </div>
+          <button type="button" class="fc-play" id="fc-play" aria-pressed="false">Hear this note</button>
+        </div>
+        <p class="fc-note">Sa on a bansuri can sit at any pitch. This chart treats Sa as C so the Western names are easy to read. Third-octave fingerings vary with the bamboo and the player's blow — a teacher will set those by ear.</p>
       </div>
 
-      <p>
+      <p class="mt-8">
+        The full studio charts below cover every register. The bansuri chart is the Hindustani
+        path Kamal teaches at Artshala. The Carnatic chart is for the South Indian eight-hole flute —
+        same studio, a different fingering system.
+      </p>
+
+      <figure class="fc-print" id="bansuri-chart">
+        <figcaption>
+          Anhad Flute · Bansuri fingering chart
+          <a class="fc-print-dl" href="dist/charts/bansuri-fingering.pdf" download>Download PDF</a>
+        </figcaption>
+        <a href="dist/charts/bansuri-fingering.png" target="_blank" rel="noopener">
+          <img src="dist/charts/bansuri-fingering.png" alt="Anhad Flute bansuri fingering chart showing Sa to Ni across lowest, middle, high and top registers" width="3168" height="2448" />
+        </a>
+      </figure>
+
+      <figure class="fc-print" id="carnatic-chart">
+        <figcaption>
+          Anhad Flute · Carnatic flute fingering chart
+          <a class="fc-print-dl" href="dist/charts/carnatic-fingering.pdf" download>Download PDF</a>
+        </figcaption>
+        <a href="dist/charts/carnatic-fingering.png" target="_blank" rel="noopener">
+          <img src="dist/charts/carnatic-fingering.png" alt="Anhad Flute Carnatic flute fingering chart for first and second register, Sa Ri Ga Ma Pa Dha Ni" width="3168" height="2448" />
+        </a>
+      </figure>
+
+      <p class="mt-8">
         Cover each hole with the soft, fleshy pad of the finger — not the fingertip — to form a
         complete seal; even a small gap will leak air and flatten or muddy the note. Beginners
         often find it useful to practice each hand separately at first, then combine them slowly,
@@ -447,6 +476,7 @@
       <a href="flute-guide.html" class="hover:text-crimson">Flute Guide</a>
       <a href="buy-a-flute.html" class="hover:text-crimson">Buy a Flute</a>
       <a href="classes.html" class="hover:text-crimson">Classes</a>
+      <a href="sound-healing-retreat.html" class="hover:text-crimson">Retreat</a>
       <a href="portfolio.html" class="hover:text-crimson">Gallery</a>
       <a href="contact.html" class="hover:text-crimson">Contact</a>
       <a href="sitemap.html" class="hover:text-crimson">Sitemap</a>
@@ -461,7 +491,7 @@
 </footer>
 
 <!-- FLOATING ACTIONS -->
-<audio id="ambient-audio" src="dist/audio/flute-ambience.m4a" loop preload="none"></audio>
+<audio id="ambient-audio" src="dist/audio/anhad-studio.mp3" loop preload="none"></audio>
 <div id="fab-stack" class="fixed bottom-5 right-5 z-40 flex flex-col gap-3 transition-all duration-300 ease-out sm:bottom-8 sm:right-8">
   <button id="music-toggle" type="button" class="fab bg-[#1a1a1a]" aria-pressed="false" aria-label="Play studio flute ambience">
     <svg id="music-icon-note" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 18V5l12-2v13" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
@@ -535,6 +565,198 @@
         ticking = true;
       }
     }, { passive: true });
+  })();
+
+  (function () {
+    var notes = [
+      { id: 'sa',  label: 'Sa',  komal: false, dev: 'सा', west: 'C',  holes: [1,1,1,1,1,1], hz: 261.63, tip: 'All six holes closed — the home note.' },
+      { id: 'rek', label: 're',  komal: true,  dev: 'रे॒', west: 'C♯', holes: [1,1,1,1,1,0.5], hz: 277.18, tip: 'Komal Re. Half-cover the last hole.' },
+      { id: 're',  label: 'Re',  komal: false, dev: 'रे', west: 'D',  holes: [1,1,1,1,1,0], hz: 293.66, tip: 'Lift the last finger (far end of the flute).' },
+      { id: 'gak', label: 'ga',  komal: true,  dev: 'ग॒', west: 'D♯', holes: [1,1,1,1,0.5,0], hz: 311.13, tip: 'Komal Ga. Half-cover hole 5.' },
+      { id: 'ga',  label: 'Ga',  komal: false, dev: 'ग', west: 'E',  holes: [1,1,1,1,0,0], hz: 329.63, tip: 'Two holes open at the far end.' },
+      { id: 'ma',  label: 'ma',  komal: false, dev: 'म', west: 'F',  holes: [1,1,1,0,0,0], hz: 349.23, tip: 'Shuddha Ma. Three holes open.' },
+      { id: 'Ma',  label: 'Ma',  komal: false, dev: 'म॑', west: 'F♯', holes: [1,1,0.5,0,0,0], hz: 369.99, tip: 'Tivra Ma. Half-cover hole 3.' },
+      { id: 'pa',  label: 'Pa',  komal: false, dev: 'प', west: 'G',  holes: [1,1,0,0,0,0], hz: 392.00, tip: 'The fifth. Left-hand ring finger lifts.' },
+      { id: 'dhak',label: 'dha', komal: true,  dev: 'ध॒', west: 'G♯', holes: [1,0.5,0,0,0,0], hz: 415.30, tip: 'Komal Dha. Half-cover hole 2.' },
+      { id: 'dha', label: 'Dha', komal: false, dev: 'ध', west: 'A',  holes: [1,0,0,0,0,0], hz: 440.00, tip: 'Only the first hole remains closed.' },
+      { id: 'nik', label: 'ni',  komal: true,  dev: 'नि॒', west: 'A♯', holes: [0.5,0,0,0,0,0], hz: 466.16, tip: 'Komal Ni. Half-cover the first hole.' },
+      { id: 'ni',  label: 'Ni',  komal: false, dev: 'नि', west: 'B',  holes: [0,0,0,0,0,0], hz: 493.88, tip: 'All six holes open.' },
+      { id: 'sa2', label: "Sa'", komal: false, dev: 'सां', west: 'C′', holes: [1,1,1,1,1,1], hz: 523.25, tip: 'Same fingering as Sa — faster, tighter breath for the upper octave.' }
+    ];
+    var holeGroup = document.getElementById('fc-holes');
+    var keysEl = document.getElementById('fc-keys');
+    var playBtn = document.getElementById('fc-play');
+    if (!holeGroup || !keysEl) return;
+
+    var xs = [210, 268, 326, 430, 488, 546];
+    xs.forEach(function (x, i) {
+      var c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+      c.setAttribute('cx', x);
+      c.setAttribute('cy', '60');
+      c.setAttribute('r', '11');
+      c.setAttribute('stroke', '#f5f3ef');
+      c.setAttribute('stroke-width', '1.4');
+      c.setAttribute('data-hole', String(i));
+      holeGroup.appendChild(c);
+    });
+
+    var current = notes[0];
+    var audioCtx = null;
+    var voice = null;
+    var holding = false;
+    var latched = false;
+    var fluteSvg = document.getElementById('fc-flute') || holeGroup.ownerSVGElement;
+
+    function paint(note) {
+      current = note;
+      holeGroup.querySelectorAll('circle').forEach(function (c, i) {
+        var v = note.holes[i];
+        if (v === 1) {
+          c.setAttribute('fill', '#224f56');
+        } else if (v === 0.5) {
+          c.setAttribute('fill', 'url(#fc-half)');
+        } else {
+          c.setAttribute('fill', '#f5f3ef');
+        }
+      });
+      document.getElementById('fc-dev').textContent = note.dev;
+      document.getElementById('fc-sargam').textContent = note.label;
+      document.getElementById('fc-west').textContent = 'Western: ' + note.west;
+      document.getElementById('fc-tip').textContent = note.tip;
+      keysEl.querySelectorAll('.fc-key').forEach(function (b) {
+        b.classList.toggle('is-on', b.getAttribute('data-id') === note.id);
+      });
+      if (voice && audioCtx) {
+        voice.osc.frequency.setTargetAtTime(current.hz, audioCtx.currentTime, 0.02);
+        if (voice.osc2) voice.osc2.frequency.setTargetAtTime(current.hz, audioCtx.currentTime, 0.02);
+      }
+    }
+
+    var half = document.createElementNS('http://www.w3.org/2000/svg', 'linearGradient');
+    half.setAttribute('id', 'fc-half');
+    half.setAttribute('x1', '0');
+    half.setAttribute('x2', '1');
+    var s1 = document.createElementNS('http://www.w3.org/2000/svg', 'stop');
+    s1.setAttribute('offset', '50%');
+    s1.setAttribute('stop-color', '#224f56');
+    var s2 = document.createElementNS('http://www.w3.org/2000/svg', 'stop');
+    s2.setAttribute('offset', '50%');
+    s2.setAttribute('stop-color', '#f5f3ef');
+    half.appendChild(s1);
+    half.appendChild(s2);
+    var defs = holeGroup.ownerSVGElement.querySelector('defs');
+    defs.appendChild(half);
+
+    notes.forEach(function (note) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'fc-key' + (note.komal ? ' is-komal' : '');
+      b.setAttribute('data-id', note.id);
+      b.textContent = note.label;
+      b.setAttribute('aria-label', note.label + ' — ' + note.west);
+      b.addEventListener('click', function () { paint(note); });
+      bindHold(b, function () { paint(note); });
+      keysEl.appendChild(b);
+    });
+
+    function syncPlayUi() {
+      var on = !!voice;
+      if (fluteSvg) fluteSvg.classList.toggle('is-playing', on);
+      if (!playBtn) return;
+      playBtn.classList.toggle('is-on', latched || on);
+      playBtn.setAttribute('aria-pressed', latched ? 'true' : 'false');
+      playBtn.textContent = latched ? 'Stop sound' : 'Hear this note';
+    }
+
+    function startTone() {
+      try {
+        audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        if (voice) {
+          voice.osc.frequency.setTargetAtTime(current.hz, audioCtx.currentTime, 0.02);
+          if (voice.osc2) voice.osc2.frequency.setTargetAtTime(current.hz, audioCtx.currentTime, 0.02);
+          syncPlayUi();
+          return;
+        }
+        var osc = audioCtx.createOscillator();
+        var osc2 = audioCtx.createOscillator();
+        var gain = audioCtx.createGain();
+        var quiet = audioCtx.createGain();
+        osc.type = 'sine';
+        osc2.type = 'triangle';
+        osc.frequency.value = current.hz;
+        osc2.frequency.value = current.hz;
+        quiet.gain.value = 0.16;
+        osc.connect(gain);
+        osc2.connect(quiet);
+        quiet.connect(gain);
+        gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.12, audioCtx.currentTime + 0.05);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc2.start();
+        voice = { osc: osc, osc2: osc2, gain: gain };
+        syncPlayUi();
+      } catch (e) {}
+    }
+
+    function stopTone() {
+      if (!voice || !audioCtx) return;
+      var now = audioCtx.currentTime;
+      var g = voice.gain;
+      var o = voice.osc;
+      var o2 = voice.osc2;
+      g.gain.cancelScheduledValues(now);
+      g.gain.setValueAtTime(Math.max(g.gain.value || 0.12, 0.0001), now);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + 0.08);
+      o.stop(now + 0.1);
+      if (o2) o2.stop(now + 0.1);
+      voice = null;
+      syncPlayUi();
+    }
+
+    function bindHold(el, beforeStart) {
+      el.addEventListener('pointerdown', function (ev) {
+        if (ev.button && ev.button !== 0) return;
+        if (beforeStart) beforeStart(ev);
+        holding = true;
+        startTone();
+        try { el.setPointerCapture(ev.pointerId); } catch (err) {}
+        ev.preventDefault();
+      });
+    }
+
+    function releaseHold() {
+      if (!holding) return;
+      holding = false;
+      if (!latched) stopTone();
+    }
+
+    window.addEventListener('pointerup', releaseHold);
+    window.addEventListener('pointercancel', releaseHold);
+
+    if (fluteSvg) bindHold(fluteSvg);
+    if (playBtn) {
+      playBtn.addEventListener('click', function () {
+        latched = !latched;
+        if (latched) startTone();
+        else stopTone();
+        syncPlayUi();
+      });
+    }
+    if (fluteSvg) {
+      fluteSvg.addEventListener('keydown', function (ev) {
+        if (ev.key !== ' ' && ev.key !== 'Enter') return;
+        ev.preventDefault();
+        holding = true;
+        startTone();
+      });
+      fluteSvg.addEventListener('keyup', function (ev) {
+        if (ev.key !== ' ' && ev.key !== 'Enter') return;
+        releaseHold();
+      });
+    }
+    paint(notes[0]);
   })();
 </script>
 </body>
