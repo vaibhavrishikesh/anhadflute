@@ -1943,3 +1943,8 @@ footer a:hover {
 }
 
 
+
+/* Lily's stay strip with two photos */
+@media (min-width: 640px) {
+  .lilys-stay-strip.lilys-stay-strip-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
