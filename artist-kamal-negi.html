@@ -82,6 +82,13 @@
   ]
 }
 </script>
+<style>
+  .artist-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin-top: 2rem; }
+  @media (min-width: 640px) { .artist-photos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } }
+  .artist-photos a { display: block; overflow: hidden; border-radius: 0.75rem; aspect-ratio: 1 / 1; }
+  .artist-photos img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease-in-out; }
+  .artist-photos a:hover img { transform: scale(1.03); }
+</style>
 </head>
 <body class="grain page-artist">
 
@@ -178,6 +185,37 @@
           His teaching centres on four pillars: blowing and embouchure, breath control, fingering and sargam, and raag into improvisation. The same unhurried attention shapes his event sets — clear tone first, not spectacle.
         </p>
       </div>
+    </div>
+  </section>
+
+  <section class="px-6 py-10 sm:py-14" aria-labelledby="live-heading">
+    <div class="mx-auto max-w-6xl">
+      <p class="kicker mb-2">On stage</p>
+      <h2 id="live-heading" class="font-serif text-3xl font-bold text-ink sm:text-4xl">Live bansuri shows</h2>
+      <div class="mt-6 max-w-3xl space-y-4 text-ink-soft">
+        <p>
+          Kamal performs live bansuri shows — solo sets and sound healing evenings, from quiet gatherings at the studio to retreats, yoga shalas and private events in Rishikesh.
+        </p>
+        <p>
+          Each show opens slowly, with a meditative alaap, and grows into raag-based melodies, shaped to the room and the people in it.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="siv-retreat px-6 py-10 sm:py-14" aria-labelledby="photos-heading">
+    <div class="mx-auto max-w-6xl">
+      <p class="kicker mb-2">Portfolio</p>
+      <h2 id="photos-heading" class="font-serif text-3xl font-bold text-ink sm:text-4xl">Kamal at Anhad Flute</h2>
+      <div class="artist-photos">
+        <a href="dist/gallery/full/gallery-17.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-17.webp" alt="Kamal Negi teaching bansuri on the Artshala balcony, Rishikesh hills behind" width="640" height="640" loading="lazy" decoding="async" /></a>
+        <a href="dist/gallery/full/gallery-32.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-32.webp" alt="Bansuri played during a session at Artshala, Rishikesh Pottery Studio" width="360" height="640" loading="lazy" decoding="async" /></a>
+        <a href="dist/gallery/full/gallery-28.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-28.webp" alt="Teacher and student playing bansuri together at Artshala, Rishikesh" width="640" height="360" loading="lazy" decoding="async" /></a>
+        <a href="dist/gallery/full/gallery-08.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-08.webp" alt="Guiding a student's bansuri hold in a one-on-one lesson at Anhad Flute" width="640" height="640" loading="lazy" decoding="async" /></a>
+        <a href="dist/gallery/full/gallery-27.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-27.webp" alt="Group bansuri session on the studio floor at Anhad Flute, Rishikesh" width="640" height="482" loading="lazy" decoding="async" /></a>
+        <a href="dist/gallery/full/gallery-12.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-12.webp" alt="Solo bansuri playing in the studio at Anhad Flute, Rishikesh" width="640" height="640" loading="lazy" decoding="async" /></a>
+      </div>
+      <a href="portfolio.html" class="book-link mt-6 inline-block">See the full gallery</a>
     </div>
   </section>
 
