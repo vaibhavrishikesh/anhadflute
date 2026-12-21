@@ -36,7 +36,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Roboto:wght@400;700;900&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="dist/styles.css" />
-<link rel="stylesheet" href="dist/theme-light.css?v=type4" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap" media="print" onload="this.media='all'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" /></noscript>
+<link rel="stylesheet" href="dist/theme-light.css?v=hero2" />
 
 <script type="application/ld+json">
 {
@@ -149,6 +151,7 @@
         </ul>
       </li>
       <li><a href="sound-healing-retreat.html" class="hover:text-crimson">Retreat</a></li>
+      <li><a href="events.html" class="hover:text-crimson">Events</a></li>
       <li><a href="portfolio.html" class="hover:text-crimson">Gallery</a></li>
       <li><a href="contact.html" class="hover:text-crimson">Contact</a></li>
     </ul>
@@ -162,6 +165,7 @@
     <li><a href="western-music-classes.html" class="block py-2 pl-4 normal-case text-crimson">&mdash; Guitar Classes</a></li>
     <li><a href="handpan-classes.html" class="block py-2 pl-4 normal-case text-ink-soft">&mdash; Handpan Classes</a></li>
     <li><a href="sound-healing-retreat.html" class="block py-2">Retreat</a></li>
+    <li><a href="events.html" class="block py-2">Events</a></li>
     <li><a href="portfolio.html" class="block py-2">Gallery</a></li>
     <li><a href="contact.html" class="block py-2">Contact</a></li>
   </ul>
@@ -224,7 +228,7 @@
       <p class="kicker mb-3 text-paper/60">Your Teacher</p>
       <div class="grid gap-8 sm:grid-cols-[0.85fr_1.15fr] sm:items-start">
         <div class="overflow-hidden rounded-xl border border-paper/15">
-          <img src="dist/teachers/pratik-sati.jpg" alt="Pratik Sati teaching guitar — Western music instructor at Anhad Flute" width="640" height="1138" loading="lazy" decoding="async" class="aspect-[3/4] w-full object-cover object-top" />
+          <img src="dist/teachers/pratik-sati.webp" alt="Pratik Sati teaching guitar — Western music instructor at Anhad Flute" width="640" height="1138" loading="lazy" decoding="async" class="aspect-[3/4] w-full object-cover object-top" />
         </div>
         <div>
       <p class="text-lg italic leading-snug font-serif">
@@ -247,9 +251,33 @@
     <section aria-labelledby="h-in-action">
       <h2 id="h-in-action" class="font-serif text-2xl font-bold text-ink sm:text-3xl">See Pratik in Action</h2>
       <p class="mt-4">A glimpse of Pratik's playing and teaching style — straight from the studio.</p>
-      <div class="mt-6 grid gap-6 sm:grid-cols-2">
-        <blockquote class="instagram-media mx-auto w-full rounded-2xl border border-rule" data-instgrm-permalink="https://www.instagram.com/reel/DEcvGkqy5Tx/" data-instgrm-version="14" style="margin:0;"></blockquote>
-        <blockquote class="instagram-media mx-auto w-full rounded-2xl border border-rule" data-instgrm-permalink="https://www.instagram.com/reel/C_p_5kdypFS/" data-instgrm-version="14" style="margin:0;"></blockquote>
+      <div class="mt-6 grid gap-8 sm:grid-cols-2">
+        <figure class="ig-reel">
+          <iframe
+            src="https://www.instagram.com/reel/DEcvGkqy5Tx/embed"
+            title="Pratik Sati — A minor pentatonic scale guitar lesson"
+            loading="lazy"
+            allowfullscreen
+            scrolling="no"
+            frameborder="0"
+          ></iframe>
+          <figcaption>
+            <a href="https://www.instagram.com/reel/DEcvGkqy5Tx/" target="_blank" rel="noopener">Watch reel on Instagram</a>
+          </figcaption>
+        </figure>
+        <figure class="ig-reel">
+          <iframe
+            src="https://www.instagram.com/reel/C_p_5kdypFS/embed"
+            title="Pratik Sati — guitar playing and teaching"
+            loading="lazy"
+            allowfullscreen
+            scrolling="no"
+            frameborder="0"
+          ></iframe>
+          <figcaption>
+            <a href="https://www.instagram.com/reel/C_p_5kdypFS/" target="_blank" rel="noopener">Watch reel on Instagram</a>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -438,6 +466,7 @@
       <a href="buy-a-flute.html" class="hover:text-crimson">Buy a Flute</a>
       <a href="classes.html" class="hover:text-crimson">Classes</a>
       <a href="sound-healing-retreat.html" class="hover:text-crimson">Retreat</a>
+      <a href="events.html" class="hover:text-crimson">Events</a>
       <a href="portfolio.html" class="hover:text-crimson">Gallery</a>
       <a href="contact.html" class="hover:text-crimson">Contact</a>
       <a href="sitemap.html" class="hover:text-crimson">Sitemap</a>
@@ -453,8 +482,13 @@
 
 <!-- FLOATING ACTIONS -->
 <audio id="ambient-audio" src="dist/audio/anhad-studio.mp3" loop preload="none"></audio>
-<div id="fab-stack" class="fixed bottom-5 right-5 z-40 flex flex-col gap-3 transition-all duration-300 ease-out sm:bottom-8 sm:right-8">
-  <button id="music-toggle" type="button" class="fab bg-[#1a1a1a]" aria-pressed="false" aria-label="Play studio flute ambience">
+<div id="fab-stack" class="fixed bottom-5 right-5 z-40 flex flex-col gap-3 sm:bottom-8 sm:right-8">
+  <div id="music-credit" class="music-credit" role="status" aria-live="polite">
+    <span class="music-credit-kicker">Now playing</span>
+    <strong>Kamal Negi</strong>
+    <span class="music-credit-meta">This bansuri is played by Kamal &mdash; Anhad Flute teacher, Rishikesh</span>
+  </div>
+  <button id="music-toggle" type="button" class="fab bg-[#1a1a1a]" aria-pressed="false" aria-label="Play bansuri by Kamal Negi" title="Bansuri by Kamal Negi — Anhad Flute">
     <svg id="music-icon-note" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 18V5l12-2v13" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="18" cy="16" r="3" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
     <svg id="music-icon-stop" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="hidden"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg>
   </button>
@@ -482,6 +516,7 @@
     var btn = document.getElementById('music-toggle');
     var iconNote = document.getElementById('music-icon-note');
     var iconStop = document.getElementById('music-icon-stop');
+    var credit = document.getElementById('music-credit');
     if (!audio || !btn) return;
     btn.addEventListener('click', function () {
       if (audio.paused) {
@@ -489,7 +524,8 @@
         btn.classList.remove('bg-ink');
         btn.classList.add('bg-crimson');
         btn.setAttribute('aria-pressed', 'true');
-        btn.setAttribute('aria-label', 'Stop studio flute ambience');
+        btn.setAttribute('aria-label', 'Stop bansuri by Kamal Negi');
+        if (credit) credit.classList.add('is-on');
         iconNote.classList.add('hidden');
         iconStop.classList.remove('hidden');
       } else {
@@ -497,7 +533,8 @@
         btn.classList.remove('bg-crimson');
         btn.classList.add('bg-ink');
         btn.setAttribute('aria-pressed', 'false');
-        btn.setAttribute('aria-label', 'Play studio flute ambience');
+        btn.setAttribute('aria-label', 'Play bansuri by Kamal Negi');
+        if (credit) credit.classList.remove('is-on');
         iconStop.classList.add('hidden');
         iconNote.classList.remove('hidden');
       }
@@ -513,9 +550,9 @@
     function onScroll() {
       var currentY = window.scrollY;
       if (currentY > lastY && currentY > 80) {
-        fab.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+        fab.classList.add('is-away');
       } else {
-        fab.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+        fab.classList.remove('is-away');
       }
       lastY = currentY;
       ticking = false;
@@ -528,6 +565,5 @@
     }, { passive: true });
   })();
 </script>
-<script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>

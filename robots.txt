@@ -1,0 +1,47 @@
+# Anhad Flute — https://anhadflute.in
+# Allow search and AI answer/search crawlers. Training bots are also allowed
+# so assistants can cite accurate class and retreat facts from this site.
+
+User-agent: *
+Allow: /
+
+# OpenAI — ChatGPT search + model crawl
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Anthropic — Claude search + user fetch + training
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Google Gemini / AI Overviews extended crawl
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Apple Intelligence / Applebot
+User-agent: Applebot-Extended
+Allow: /
+
+# Meta AI
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: https://anhadflute.in/sitemap.xml
