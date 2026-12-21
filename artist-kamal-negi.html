@@ -83,9 +83,9 @@
 }
 </script>
 <style>
-  .artist-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin-top: 2rem; }
-  @media (min-width: 640px) { .artist-photos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } }
-  .artist-photos a { display: block; overflow: hidden; border-radius: 0.75rem; aspect-ratio: 1 / 1; }
+  .artist-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin-top: 2rem; max-width: 44rem; }
+  @media (min-width: 640px) { .artist-photos { gap: 1rem; } }
+  .artist-photos a { display: block; overflow: hidden; border-radius: 0.75rem; aspect-ratio: 4 / 5; }
   .artist-photos img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease-in-out; }
   .artist-photos a:hover img { transform: scale(1.03); }
 </style>
@@ -208,12 +208,8 @@
       <p class="kicker mb-2">Portfolio</p>
       <h2 id="photos-heading" class="font-serif text-3xl font-bold text-ink sm:text-4xl">Kamal at Anhad Flute</h2>
       <div class="artist-photos">
-        <a href="dist/gallery/full/gallery-17.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-17.webp" alt="Kamal Negi teaching bansuri on the Artshala balcony, Rishikesh hills behind" width="640" height="640" loading="lazy" decoding="async" /></a>
-        <a href="dist/gallery/full/gallery-32.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-32.webp" alt="Bansuri played during a session at Artshala, Rishikesh Pottery Studio" width="360" height="640" loading="lazy" decoding="async" /></a>
-        <a href="dist/gallery/full/gallery-28.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-28.webp" alt="Teacher and student playing bansuri together at Artshala, Rishikesh" width="640" height="360" loading="lazy" decoding="async" /></a>
-        <a href="dist/gallery/full/gallery-08.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-08.webp" alt="Guiding a student's bansuri hold in a one-on-one lesson at Anhad Flute" width="640" height="640" loading="lazy" decoding="async" /></a>
-        <a href="dist/gallery/full/gallery-27.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-27.webp" alt="Group bansuri session on the studio floor at Anhad Flute, Rishikesh" width="640" height="482" loading="lazy" decoding="async" /></a>
-        <a href="dist/gallery/full/gallery-12.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-12.webp" alt="Solo bansuri playing in the studio at Anhad Flute, Rishikesh" width="640" height="640" loading="lazy" decoding="async" /></a>
+        <a href="dist/gallery/full/gallery-25.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-25.webp" alt="Kamal Negi guiding a student on bansuri embouchure on the Artshala balcony, Rishikesh hills behind" width="640" height="640" loading="lazy" decoding="async" /></a>
+        <a href="dist/gallery/full/gallery-32.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-32.webp" alt="Kamal Negi playing bansuri at Artshala, Rishikesh Pottery Studio" width="360" height="640" loading="lazy" decoding="async" /></a>
       </div>
       <a href="portfolio.html" class="book-link mt-6 inline-block">See the full gallery</a>
     </div>
