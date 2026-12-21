@@ -276,7 +276,7 @@
     btn.setAttribute('aria-label', 'Open photo: ' + p.alt);
     btn.dataset.index = String(i);
     const img = document.createElement('img');
-    img.src = `dist/gallery/thumb/gallery-${p.n}.webp`;
+    img.src = `dist/gallery/thumb/gallery-${p.n}.webp?v=2`;
     img.alt = p.alt;
     img.loading = 'lazy';
     img.className = 'w-full outline outline-1 -outline-offset-1 outline-black/10 transition-transform duration-300 ease-out group-hover:scale-[1.04] group-active:scale-[0.97]';
@@ -297,7 +297,7 @@
   function showPhoto(i) {
     currentIndex = (i + photos.length) % photos.length;
     const p = photos[currentIndex];
-    lightboxImg.src = `dist/gallery/full/gallery-${p.n}.webp`;
+    lightboxImg.src = `dist/gallery/full/gallery-${p.n}.webp?v=2`;
     lightboxImg.alt = p.alt;
     lightboxCounter.textContent = `${currentIndex + 1} / ${photos.length}`;
   }

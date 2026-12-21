@@ -29,8 +29,8 @@ window.ANHAD_ARTISTS = [
       { type: 'instagram', id: 'DcI8OvzzRdK', title: 'Live bansuri with a singer at Rumi Café, Rishikesh' }
     ],
     photos: [
-      { src: 'dist/gallery/thumb/gallery-25.webp', full: 'dist/gallery/full/gallery-25.webp', alt: 'Kamal Negi guiding a student on bansuri embouchure on the Artshala balcony, Rishikesh hills behind' },
-      { src: 'dist/gallery/thumb/gallery-32.webp', full: 'dist/gallery/full/gallery-32.webp', alt: 'Kamal Negi playing bansuri at Artshala, Rishikesh Pottery Studio' }
+      { src: 'dist/gallery/thumb/gallery-25.webp?v=2', full: 'dist/gallery/full/gallery-25.webp?v=2', alt: 'Kamal Negi guiding a student on bansuri embouchure on the Artshala balcony, Rishikesh hills behind' },
+      { src: 'dist/gallery/thumb/gallery-32.webp?v=2', full: 'dist/gallery/full/gallery-32.webp?v=2', alt: 'Kamal Negi playing bansuri at Artshala, Rishikesh Pottery Studio' }
     ]
   }
 ];
