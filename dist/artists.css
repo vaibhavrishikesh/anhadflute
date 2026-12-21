@@ -52,3 +52,8 @@
 #artist-portfolio .artist-photo-grid a { aspect-ratio: 4 / 5; }
 .artist-page-head { max-width: 46rem; }
 .artist-page-intro { margin-top: 1rem; color: #4a7178; line-height: 1.65; }
+
+/* Events page: four event types in a 2 x 2 grid */
+@media (min-width: 768px) {
+  .event-types-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
