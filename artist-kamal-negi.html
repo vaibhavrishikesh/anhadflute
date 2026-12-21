@@ -82,13 +82,7 @@
   ]
 }
 </script>
-<style>
-  .artist-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin-top: 2rem; max-width: 44rem; }
-  @media (min-width: 640px) { .artist-photos { gap: 1rem; } }
-  .artist-photos a { display: block; overflow: hidden; border-radius: 0.75rem; aspect-ratio: 4 / 5; }
-  .artist-photos img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease-in-out; }
-  .artist-photos a:hover img { transform: scale(1.03); }
-</style>
+<link rel="stylesheet" href="dist/artists.css" />
 </head>
 <body class="grain page-artist">
 
@@ -203,16 +197,9 @@
     </div>
   </section>
 
-  <section class="siv-retreat px-6 py-10 sm:py-14" aria-labelledby="photos-heading">
-    <div class="mx-auto max-w-6xl">
-      <p class="kicker mb-2">Portfolio</p>
-      <h2 id="photos-heading" class="font-serif text-3xl font-bold text-ink sm:text-4xl">Kamal at Anhad Flute</h2>
-      <div class="artist-photos">
-        <a href="dist/gallery/full/gallery-25.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-25.webp" alt="Kamal Negi guiding a student on bansuri embouchure on the Artshala balcony, Rishikesh hills behind" width="640" height="640" loading="lazy" decoding="async" /></a>
-        <a href="dist/gallery/full/gallery-32.webp" target="_blank" rel="noopener"><img src="dist/gallery/thumb/gallery-32.webp" alt="Kamal Negi playing bansuri at Artshala, Rishikesh Pottery Studio" width="360" height="640" loading="lazy" decoding="async" /></a>
-      </div>
-      <a href="portfolio.html" class="book-link mt-6 inline-block">See the full gallery</a>
-    </div>
+  <section class="siv-retreat px-6 py-10 sm:py-14" aria-label="Kamal Negi portfolio">
+    <div class="mx-auto max-w-6xl" id="artist-portfolio" data-artist="kamal-negi"></div>
+    <script src="dist/artists.js" defer></script>
   </section>
 
   <section class="px-6 py-10 sm:py-14" aria-labelledby="book-for-heading">

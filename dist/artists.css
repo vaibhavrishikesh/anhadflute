@@ -1,0 +1,54 @@
+/* Anhad artists: Events cards and portfolio pages (data in dist/artists.js) */
+.artist-list { display: grid; gap: 1.75rem; margin-top: 2rem; }
+
+.artist-card {
+  display: grid;
+  background: #fff;
+  border: 1px solid #ddd6c8;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+@media (min-width: 768px) {
+  .artist-card { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); }
+  .artist-card.no-video { grid-template-columns: 1fr; }
+}
+.artist-card-media { background: #f6efe4; padding: 1rem; display: flex; justify-content: center; }
+.artist-card.no-video .artist-card-media { display: none; }
+.artist-card-body { padding: 1.4rem 1.3rem 1.6rem; }
+@media (min-width: 768px) { .artist-card-body { padding: 2rem 2rem 2rem 1.5rem; } }
+.artist-card-body h3 {
+  font-family: Roboto, Lato, sans-serif;
+  font-weight: 900;
+  font-size: 1.6rem;
+  color: #224f56;
+  letter-spacing: -0.02em;
+  margin: 0.15rem 0 0.75rem;
+}
+.artist-card-body h3 a:hover { color: #6e1c28; }
+.artist-card-body > p:not(.kicker) { margin: 0 0 0.6rem; font-size: 0.95rem; line-height: 1.6; color: #4a7178; }
+
+.artist-video { margin: 0; width: 100%; max-width: 340px; }
+.artist-video iframe.is-instagram { width: 100%; height: 600px; border: 0; border-radius: 0.75rem; background: #fff; }
+.artist-video iframe.is-youtube { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 0.75rem; }
+.artist-video video.is-file { width: 100%; border-radius: 0.75rem; background: #000; }
+.artist-video figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 0.75rem; margin-top: 0.5rem; font-size: 0.8rem; color: #4a7178; }
+.artist-video figcaption a { color: #6e1c28; font-weight: 600; }
+.artist-video figcaption a:hover { text-decoration: underline; }
+
+.artist-photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; margin-top: 1.1rem; }
+.artist-photo-grid a { display: block; overflow: hidden; border-radius: 0.6rem; aspect-ratio: 4 / 3; }
+.artist-photo-grid img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; }
+.artist-photo-grid a:hover img { transform: scale(1.03); }
+.artist-card .artist-photo-grid { max-width: 30rem; }
+
+.artist-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem 1.2rem; margin-top: 1.4rem; }
+
+/* portfolio page */
+#artist-portfolio .artist-video-grid { display: grid; gap: 1.5rem; margin-top: 1.5rem; }
+@media (min-width: 640px) { #artist-portfolio .artist-video-grid { grid-template-columns: repeat(2, minmax(0, 340px)); } }
+@media (min-width: 1024px) { #artist-portfolio .artist-video-grid { grid-template-columns: repeat(3, minmax(0, 340px)); } }
+#artist-portfolio .artist-photo-grid { margin-top: 1.5rem; max-width: 52rem; }
+@media (min-width: 640px) { #artist-portfolio .artist-photo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+#artist-portfolio .artist-photo-grid a { aspect-ratio: 4 / 5; }
+.artist-page-head { max-width: 46rem; }
+.artist-page-intro { margin-top: 1rem; color: #4a7178; line-height: 1.65; }
